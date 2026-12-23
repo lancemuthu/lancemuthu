@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lance Smith
 
-![Lance Smith - Web Data Infrastructure](https://capsule-render.vercel.app/api?type=venom&height=240&color=0:0f172a,50:312e81,100:06b6d4&text=Lance%20Smith&fontColor=ffffff&fontSize=65&fontAlignY=40&desc=Web%20Data%20Infrastructure%20%7C%20AI%20%7C%20Market%20Intelligence&descAlignY=62&animation=fadeIn)
+![Lance Smith Banner](https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0f172a,50:312e81,100:06b6d4&text=Lance%20Smith&fontColor=ffffff&fontSize=65&fontAlignY=42&desc=Web%20Data%20Infrastructure%20%7C%20AI%20%7C%20Market%20Intelligence&descAlignY=65&animation=fadeIn)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=Turning+the+Web+into+Structured+Data;Building+Web+Scraping+APIs;Powering+AI+with+Clean+Data;Making+Web+Data+Work+for+Business)
 
